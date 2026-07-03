@@ -1,0 +1,14 @@
+# 忽略虚拟环境
+.venv/
+
+# 忽略所有文件
+*
+
+# 但保留 Jupyter Notebook 课件
+!*.ipynb
+
+# 保留 README
+!README.md
+
+# 保留本文件本身
+!.gitignore
